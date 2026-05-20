@@ -1,0 +1,32 @@
+{
+    "name": "vsmov/theme-xiaoyakankan",
+    "description": "VsMov's xiaoyakankan theme",
+    "type": "library",
+    "authors": [
+        {
+            "name": "vsmov",
+            "email": "dev@vsmov.cc"
+        }
+    ],
+    "require": {
+        "laravel/framework": "^6|^7|^8",
+        "ckfinder/ckfinder-laravel-package": "v3.5.2.1",
+        "vsmov/vsmov-core": "^1.0.0"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "VsMov\\Themexiaoyakankan\\": "src/",
+            "VsMov\\Themexiaoyakankan\\Database\\Factories\\": "database/factories/",
+            "VsMov\\Themexiaoyakankan\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "VsMov\\Themexiaoyakankan\\ThemexiaoyakankanServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable"
+}
