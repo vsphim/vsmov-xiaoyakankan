@@ -1,5 +1,5 @@
 {
-    "name": "vsmov/theme-xiaoyakankan",
+    "name": "vsmov2/theme-xiaoyakankan",
     "description": "VsMov's xiaoyakankan theme",
     "type": "library",
     "authors": [
@@ -11,7 +11,7 @@
     "require": {
         "laravel/framework": "^6|^7|^8",
         "ckfinder/ckfinder-laravel-package": "v3.5.2.1",
-        "vsmov/vsmov-core": "^1.0.0"
+        "vsmov2/vsmov-core": "^1.0.0"
     },
     "license": "MIT",
     "autoload": {
